@@ -1,0 +1,8 @@
+models/
+data/
+cache/
+papers/
+__pycache__/
+*.log
+.DS_Store
+.venv/

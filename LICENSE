@@ -1,0 +1,39 @@
+Quantum Adapter Research-Only License, version 1.0
+
+Copyright (c) 2026 Amit Yadav. All rights reserved except as granted below.
+
+"Material" means the code, trained adapter files, circuits, results and
+documentation in this repository. "Research Use" means study, teaching,
+experiments, benchmarking, peer review and publication whose purpose is to
+gain or share knowledge, and not to provide, improve or support a product,
+a service or the operations of a business.
+
+1. Grant. You may use, copy, run and modify the Material for Research Use only,
+   free of charge. This grant is non-exclusive, non-transferable and worldwide.
+
+2. No other use. Any use that is not Research Use is not permitted without
+   prior written permission from the copyright holder. This includes use in or
+   for a product or paid service, internal use in running a business, selling
+   or sublicensing the Material, and using it to train or build a model that is
+   deployed outside Research Use.
+
+3. Sharing. You may share the Material, changed or unchanged, for Research Use
+   only, if you include this license in full, keep the copyright notice, and
+   state clearly what you changed. Changed versions must stay under this license.
+
+4. Credit. Publications that use the Material must cite this repository.
+
+5. Results. You own your own research results and papers. You may publish them.
+
+6. Other people's work. The base model, the dataset and the software libraries
+   are not part of the Material. They stay under their own licenses.
+
+7. Ending. If you break these terms, your rights under this license end at
+   once and you must stop using the Material and delete your copies.
+
+8. No warranty. THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, DAMAGE
+   OR OTHER LIABILITY ARISING FROM THE MATERIAL OR ITS USE, TO THE EXTENT THE
+   LAW ALLOWS.
+
+For permission for any other use, open an issue in this repository.
